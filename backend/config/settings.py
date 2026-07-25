@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-j6m%3vshvgdlv6s4-hy6n^d2#j^epxkg=thxga-v=a62=8+zcv
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "presentations.atalha.com",
+    "127.0.0.1",
+    "localhost",
+]
 
 
 # Application definition
